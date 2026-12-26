@@ -6,14 +6,14 @@
             "bin": [
                 "zz.exe"
             ],
-            "hash": "a15ef8be00e1d4960a500695217d1a0d5654dc02cda3d2ff1129c22a93b623d7"
+            "hash": "af3eafad2e8eb8c1f87f6b52bc74aa71bc9c1b1c2441c58c0aadb92d88457c9f"
         },
         "arm64": {
             "url": "https://github.com/townsendmerino/zz/releases/download/v0.1.0/zz_0.1.0_windows_arm64.zip",
             "bin": [
                 "zz.exe"
             ],
-            "hash": "d046cf7d6579ec38faeb62b76a653d9756fe5b6f5da83f298c07ff694bef0118"
+            "hash": "fea16aacaa6626c449821f60e9e277874b40ecfc6cf0aa0ef739f46fdf038358"
         }
     },
     "homepage": "https://github.com/townsendmerino/zz",
