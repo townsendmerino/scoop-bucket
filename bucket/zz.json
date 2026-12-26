@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/townsendmerino/zz/releases/download/v0.1.0/zz_0.1.0_windows_amd64.zip",
+            "bin": [
+                "zz.exe"
+            ],
+            "hash": "a15ef8be00e1d4960a500695217d1a0d5654dc02cda3d2ff1129c22a93b623d7"
+        },
+        "arm64": {
+            "url": "https://github.com/townsendmerino/zz/releases/download/v0.1.0/zz_0.1.0_windows_arm64.zip",
+            "bin": [
+                "zz.exe"
+            ],
+            "hash": "d046cf7d6579ec38faeb62b76a653d9756fe5b6f5da83f298c07ff694bef0118"
+        }
+    },
+    "homepage": "https://github.com/townsendmerino/zz",
+    "license": "Apache-2.0",
+    "description": "Content-aware multi-lane compressor and archiver in pure Go"
+}
