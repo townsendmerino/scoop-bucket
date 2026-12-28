@@ -1,19 +1,19 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/townsendmerino/zd/releases/download/v0.1.1/zd_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/townsendmerino/zd/releases/download/v0.1.2/zd_0.1.2_windows_amd64.zip",
             "bin": [
                 "zd.exe"
             ],
-            "hash": "98c86a40fde29c812d36e10d5631da236ca382651eab3310e6ba61ca79738ee6"
+            "hash": "24b1485b3a71b63aa0109a098fc791c6af1678e08386bb90ec58a29e54ee7023"
         },
         "arm64": {
-            "url": "https://github.com/townsendmerino/zd/releases/download/v0.1.1/zd_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/townsendmerino/zd/releases/download/v0.1.2/zd_0.1.2_windows_arm64.zip",
             "bin": [
                 "zd.exe"
             ],
-            "hash": "162a79fe26e08e6061c392e0c7172674f867e152594bc9304ecaef1367c3b803"
+            "hash": "82e8ef4e82db035e7e68dc3d529c84f6368bb74fc6dae19daea275d75bbfbd83"
         }
     },
     "homepage": "https://github.com/townsendmerino/zd",
